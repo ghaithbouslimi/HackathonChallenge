@@ -15,7 +15,6 @@ public class MailConfig {
         JavaMailSenderImpl mailSender = new JavaMailSenderImpl();
         mailSender.setHost("smtp.gmail.com");
         mailSender.setPort(587);
-        mailSender.setUsername("ahmedwahchi0@gmail.com");
         mailSender.setPassword("daqk atmz wbip fexk");
 
         Properties props = mailSender.getJavaMailProperties();
